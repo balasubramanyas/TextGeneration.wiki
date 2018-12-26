@@ -5,5 +5,5 @@ This project implemented using Tensorflow.
 <br>           Type : GRU (Gated Recurrent Unit)
 <br>           Recurrent activation function : Sigmoid.
 <br>
-Code reference : 
+<a href="https://github.com/balasubramanyas/TextGeneration/tree/master/src/com/sbala/textgeneration">Code reference</a>
           
